@@ -37,13 +37,26 @@
     "https://www.tiktok.com/@nano01oficial"
   ],
   "track": [
-    { "@type": "MusicRecording", "name": "O poste mijando no cachorro", "url": "https://distrokid.com/hyperfollow/nano01/o-poste-mijando-no-cachorro" },
-    { "@type": "MusicRecording", "name": "Pix da patroa", "url": "https://distrokid.com/hyperfollow/nano01/pix-da-patroa" },
-    { "@type": "MusicRecording", "name": "Chora no 22 bebê", "url": "https://distrokid.com/hyperfollow/nano01/chora-no-22-beb" },
-    { "@type": "MusicRecording", "name": "Grito de um amor proibido", "url": "https://distrokid.com/hyperfollow/nano01/grito-de-um-amor-proibido" },
-    { "@type": "MusicRecording", "name": "Painel eletrônico", "url": "https://distrokid.com/hyperfollow/nano01/painel-eletrnico-2" },
-    { "@type": "MusicRecording", "name": "Questão de tempo", "url": "https://distrokid.com/hyperfollow/nano01/questo-de-tempo" },
-    { "@type": "MusicRecording", "name": "Caminhão boiadeiro", "url": "https://distrokid.com/hyperfollow/nano01/modo-sertanejo" }
+    { "@type": "MusicRecording", "name": "Spend The Dollars", "url": "https://distrokid.com/hyperfollow/nano01/spend-the-dollars" },
+    { "@type": "MusicRecording", "name": "Bate o Copo na Mesa", "url": "https://distrokid.com/hyperfollow/nano01/bate-o-copo-na-mesa" },
+    { "@type": "MusicRecording", "name": "Glow", "url": "https://distrokid.com/hyperfollow/nano01/glow" },
+    { "@type": "MusicRecording", "name": "Volt", "url": "https://distrokid.com/hyperfollow/nano01/volt" },
+    { "@type": "MusicRecording", "name": "Pulse", "url": "https://distrokid.com/hyperfollow/nano01/pulse" },
+    { "@type": "MusicRecording", "name": "Mulher Feia", "url": "https://distrokid.com/hyperfollow/nano01/mulher-feia" },
+    { "@type": "MusicRecording", "name": "Echoes of the Street", "url": "https://distrokid.com/hyperfollow/nano01/echoes-of-the-street" },
+    { "@type": "MusicRecording", "name": "Concrete Echoes", "url": "https://distrokid.com/hyperfollow/nano01/concrete-echoes" },
+    { "@type": "MusicRecording", "name": "Empty Pavement", "url": "https://distrokid.com/hyperfollow/nano01/empty-pavement" },
+    { "@type": "MusicRecording", "name": "Offline Baby", "url": "https://distrokid.com/hyperfollow/nano01/offline-baby" },
+    { "@type": "MusicRecording", "name": "Flash Fame", "url": "https://distrokid.com/hyperfollow/nano01/flash-fame" },
+    { "@type": "MusicRecording", "name": "Quebrando a Ilusão", "url": "https://distrokid.com/hyperfollow/nano01/quebrando-a-ilusao" },
+    { "@type": "MusicRecording", "name": "The Street Lamp Pissing on the Dog", "url": "https://distrokid.com/hyperfollow/nano01/the-street-lamp-pissing-on-the-dog" },
+    { "@type": "MusicRecording", "name": "O Papagaio Bêbado e o Jupará", "url": "https://distrokid.com/hyperfollow/nano01/o-papagaio-bebado-e-o-jupar" },
+    { "@type": "MusicRecording", "name": "Chora no 22 Bebê", "url": "https://distrokid.com/hyperfollow/nano01/chora-no-22-beb" },
+    { "@type": "MusicRecording", "name": "O Poste Mijando no Cachorro", "url": "https://distrokid.com/hyperfollow/nano01/o-poste-mijando-no-cachorro" },
+    { "@type": "MusicRecording", "name": "Grito de um Amor Proibido", "url": "https://distrokid.com/hyperfollow/nano01/grito-de-um-amor-proibido" },
+    { "@type": "MusicRecording", "name": "Amor Dividindo", "url": "https://distrokid.com/hyperfollow/nano01/amor-dividindo" },
+    { "@type": "MusicRecording", "name": "O Fantasma da Novinha", "url": "https://distrokid.com/hyperfollow/nano01/o-fantasma-da-novinha" },
+    { "@type": "MusicRecording", "name": "The Soul of the People", "url": "https://distrokid.com/hyperfollow/nano01/the-soul-of-the-people" }
   ],
   "description": "Creator Hub oficial do compositor e produtor musical independente Nano01 (Nano 01). Repertório completo de músicas, estúdio de criação de cards para fãs e mural global."
 }
@@ -251,7 +264,7 @@ tailwind.config = {
               <div class="w-12 h-12 mx-auto rounded-full overflow-hidden border border-emerald-400 shadow-md">
                 <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Nano01" class="w-full h-full object-cover">
               </div>
-              <h3 id="card-song-title" class="font-bold text-white text-lg">Chora no 22 bebê</h3>
+              <h3 id="card-song-title" class="font-bold text-white text-lg">Spend The Dollars</h3>
               <p class="text-xs text-gray-400">Nano01 Official Studio</p>
             </div>
 
@@ -312,35 +325,93 @@ const SUPABASE_KEY = 'sb_publishable_aJLgcDU4wygZgab9-PqNpA_1tPYcx_U';
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const officialCatalog = [
-  { name: 'O poste mijando no cachorro', link: 'https://distrokid.com/hyperfollow/nano01/o-poste-mijando-no-cachorro' },
-  { name: 'Pix da patroa', link: 'https://distrokid.com/hyperfollow/nano01/pix-da-patroa' },
-  { name: 'Chora no 22 bebê', link: 'https://distrokid.com/hyperfollow/nano01/chora-no-22-beb' },
-  { name: 'The Street Lamp Pissing on the Dog', link: 'https://distrokid.com/hyperfollow/nano01/the-street-lamp-pissing-on-the-dog' },
-  { name: 'Grito de um amor proibido', link: 'https://distrokid.com/hyperfollow/nano01/grito-de-um-amor-proibido' },
-  { name: 'O papagaio bêbado e o jupará', link: 'https://distrokid.com/hyperfollow/nano01/o-papagaio-bbado-e-o-jupar' },
-  { name: 'Flash & Fame', link: 'https://distrokid.com/hyperfollow/nano01/flash--fame' },
-  { name: 'Neblina na pista', link: 'https://distrokid.com/hyperfollow/nano01/neblina-na-pista' },
-  { name: 'THE SOUL OF THE PEOPLE', link: 'https://distrokid.com/hyperfollow/nano01/the-soul-of-the-people' },
-  { name: 'AMOR DIVIDINDO', link: 'https://distrokid.com/hyperfollow/nano01/amor-dividindo' },
-  { name: 'Hoje eu vou beber', link: 'https://distrokid.com/hyperfollow/nano01/hoje-eu-vou-beber' },
-  { name: 'O fantasma do lar', link: 'https://distrokid.com/hyperfollow/nano01/o-fantasma-do-lar' },
-  { name: 'Painel eletrônico', link: 'https://distrokid.com/hyperfollow/nano01/painel-eletrnico-2' },
+  { name: 'Spend The Dollars', link: 'https://distrokid.com/hyperfollow/nano01/spend-the-dollars' },
+  { name: 'Bate o Copo na Mesa', link: 'https://distrokid.com/hyperfollow/nano01/bate-o-copo-na-mesa' },
+  { name: 'Glow', link: 'https://distrokid.com/hyperfollow/nano01/glow' },
+  { name: 'Volt', link: 'https://distrokid.com/hyperfollow/nano01/volt' },
+  { name: 'Pulse', link: 'https://distrokid.com/hyperfollow/nano01/pulse' },
+  { name: 'Mulher Feia', link: 'https://distrokid.com/hyperfollow/nano01/mulher-feia' },
+  { name: 'Echoes of the Street', link: 'https://distrokid.com/hyperfollow/nano01/echoes-of-the-street' },
+  { name: 'Concrete Echoes', link: 'https://distrokid.com/hyperfollow/nano01/concrete-echoes' },
+  { name: 'Empty Pavement', link: 'https://distrokid.com/hyperfollow/nano01/empty-pavement' },
+  { name: 'Offline Baby', link: 'https://distrokid.com/hyperfollow/nano01/offline-baby' },
+  { name: 'Flash Fame', link: 'https://distrokid.com/hyperfollow/nano01/flash-fame' },
   { name: 'Quebrando a Ilusão', link: 'https://distrokid.com/hyperfollow/nano01/quebrando-a-ilusao' },
-  { name: 'The Vision Is Clear', link: 'https://distrokid.com/hyperfollow/nano01/the-vision-is-clear' },
-  { name: 'A caminhada', link: 'https://distrokid.com/hyperfollow/nano01/a-caminhada' },
-  { name: 'Doi de mais', link: 'https://distrokid.com/hyperfollow/nano01/doi-de-mais' },
-  { name: 'Ema da Bahia', link: 'https://distrokid.com/hyperfollow/nano01/ema-da-bahia' },
-  { name: 'Nova batida', link: 'https://distrokid.com/hyperfollow/nano01/nova-batida' },
-  { name: 'Oxigênio', link: 'https://distrokid.com/hyperfollow/nano01/oxigenio' },
-  { name: 'Questão de tempo', link: 'https://distrokid.com/hyperfollow/nano01/questo-de-tempo' },
-  { name: 'SER PAI NÃO TEM MANUAL', link: 'https://distrokid.com/hyperfollow/nano01/ser-pai-no-tem-manual' },
+  { name: 'The Street Lamp Pissing on the Dog', link: 'https://distrokid.com/hyperfollow/nano01/the-street-lamp-pissing-on-the-dog' },
+  { name: 'O Papagaio Bêbado e o Jupará', link: 'https://distrokid.com/hyperfollow/nano01/o-papagaio-bebado-e-o-jupar' },
+  { name: 'Chora no 22 Bebê', link: 'https://distrokid.com/hyperfollow/nano01/chora-no-22-beb' },
+  { name: 'O Poste Mijando no Cachorro', link: 'https://distrokid.com/hyperfollow/nano01/o-poste-mijando-no-cachorro' },
+  { name: 'Grito de um Amor Proibido', link: 'https://distrokid.com/hyperfollow/nano01/grito-de-um-amor-proibido' },
+  { name: 'Amor Dividindo', link: 'https://distrokid.com/hyperfollow/nano01/amor-dividindo' },
+  { name: 'O Fantasma da Novinha', link: 'https://distrokid.com/hyperfollow/nano01/o-fantasma-da-novinha' },
+  { name: 'The Soul of the People', link: 'https://distrokid.com/hyperfollow/nano01/the-soul-of-the-people' },
+  { name: 'A Alma do Povo', link: 'https://distrokid.com/hyperfollow/nano01/a-alma-do-povo' },
+  { name: 'Soberania', link: 'https://distrokid.com/hyperfollow/nano01/soberania' },
+  { name: 'Ser Pai Não Tem Manual', link: 'https://distrokid.com/hyperfollow/nano01/ser-pai-nao-tem-manual' },
+  { name: 'A Letra é Minha', link: 'https://distrokid.com/hyperfollow/nano01/a-letra-e-minha' },
+  { name: 'O Dinossauro', link: 'https://distrokid.com/hyperfollow/nano01/o-dinossauro' },
+  { name: 'IA Não Tem Alma', link: 'https://distrokid.com/hyperfollow/nano01/ia-nao-tem-alma' },
+  { name: 'Sinfonia Binária', link: 'https://distrokid.com/hyperfollow/nano01/sinfonia-binaria' },
+  { name: 'Sem Atalho', link: 'https://distrokid.com/hyperfollow/nano01/sem-atalho' },
+  { name: 'Dono do Meu Tempo', link: 'https://distrokid.com/hyperfollow/nano01/dono-do-meu-tempo' },
+  { name: 'Clean Aesthetic', link: 'https://distrokid.com/hyperfollow/nano01/clean-aesthetic' },
+  { name: 'Friday Night Vision', link: 'https://distrokid.com/hyperfollow/nano01/friday-night-vision' },
+  { name: 'Pix da Patroa', link: 'https://distrokid.com/hyperfollow/nano01/pix-da-patroa' },
+  { name: 'Quem Cantar Rap Também Ama', link: 'https://distrokid.com/hyperfollow/nano01/quem-cantar-rap-tambem-ama' },
+  { name: 'O Corre Não Espera', link: 'https://distrokid.com/hyperfollow/nano01/o-corre-nao-espera' },
+  { name: 'O Futuro é Você', link: 'https://distrokid.com/hyperfollow/nano01/o-futuro-e-voc' },
+  { name: 'Doutor da Quebrada', link: 'https://distrokid.com/hyperfollow/nano01/doutor-da-quebrada' },
+  { name: 'Código Fraturado', link: 'https://distrokid.com/hyperfollow/nano01/codigo-fraturado' },
+  { name: 'Protocolo de Honra', link: 'https://distrokid.com/hyperfollow/nano01/protocolo-de-honra' },
+  { name: 'Protocolo de Retorno', link: 'https://distrokid.com/hyperfollow/nano01/protocolo-de-retorno' },
+  { name: 'Protocolo de Distância', link: 'https://distrokid.com/hyperfollow/nano01/protocolo-de-distancia' },
+  { name: 'Protocolo Amarelo', link: 'https://distrokid.com/hyperfollow/nano01/protocolo-amarelo' },
+  { name: 'Modo Sertanejo', link: 'https://distrokid.com/hyperfollow/nano01/modo-sertanejo' },
+  { name: 'Hoje Eu Vou Beber', link: 'https://distrokid.com/hyperfollow/nano01/hoje-eu-vou-beber' },
+  { name: 'O Gole do Esquecimento', link: 'https://distrokid.com/hyperfollow/nano01/o-gole-do-esquecimento' },
+  { name: 'O Fantasma do Lar', link: 'https://distrokid.com/hyperfollow/nano01/o-fantasma-do-lar' },
+  { name: 'A Caminhada', link: 'https://distrokid.com/hyperfollow/nano01/a-caminhada' },
   { name: 'United We Rise', link: 'https://distrokid.com/hyperfollow/nano01/united-we-rise' },
-  { name: 'Vitrine de vidro', link: 'https://distrokid.com/hyperfollow/nano01/vitrine-de-vidro' },
-  { name: 'A ALMA DO POVO', link: 'https://distrokid.com/hyperfollow/nano01/a-alma-do-povo' },
-  { name: 'Caminhão boiadeiro', link: 'https://distrokid.com/hyperfollow/nano01/modo-sertanejo' },
-  { name: 'Canto seguro', link: 'https://distrokid.com/hyperfollow/nano01/canto-seguro' },
-  { name: 'Coração embriagado', link: 'https://distrokid.com/hyperfollow/nano01/corao-embriagado' },
-  { name: 'CÓDIGO FRATURADO', link: 'https://distrokid.com/hyperfollow/nano01/cdigo-fraturado' }
+  { name: 'Questão de Tempo', link: 'https://distrokid.com/hyperfollow/nano01/questao-de-tempo' },
+  { name: 'Dói de Mais', link: 'https://distrokid.com/hyperfollow/nano01/doi-de-mais' },
+  { name: 'Frutinha', link: 'https://distrokid.com/hyperfollow/nano01/frutinha' },
+  { name: 'Ponte Pro Amanhecer', link: 'https://distrokid.com/hyperfollow/nano01/ponte-pro-amanhecer' },
+  { name: 'Midnight Canvas', link: 'https://distrokid.com/hyperfollow/nano01/midnight-canvas' },
+  { name: 'Estilo Prudente', link: 'https://distrokid.com/hyperfollow/nano01/estilo-prudente' },
+  { name: 'Piseiro Noel', link: 'https://distrokid.com/hyperfollow/nano01/piseiro-noel' },
+  { name: 'O Prejuízo Tá Pago', link: 'https://distrokid.com/hyperfollow/nano01/o-prejuizo-ta-pago' },
+  { name: 'Eu Não Beijo Ex', link: 'https://distrokid.com/hyperfollow/nano01/eu-nao-beijo-ex' },
+  { name: 'Canto Seguro', link: 'https://distrokid.com/hyperfollow/nano01/canto-seguro' },
+  { name: 'Coração Embriagado', link: 'https://distrokid.com/hyperfollow/nano01/corae-embriagado' },
+  { name: 'Painel Eletrônico 2', link: 'https://distrokid.com/hyperfollow/nano01/painel-eletronico-2' },
+  { name: 'Nova Batida', link: 'https://distrokid.com/hyperfollow/nano01/nova-batida' },
+  { name: 'The Chicago Shift', link: 'https://distrokid.com/hyperfollow/nano01/the-chicago-shlft' },
+  { name: 'Pãozinho de Mel', link: 'https://distrokid.com/hyperfollow/nano01/paozinho-de-mel' },
+  { name: 'Ema da Bahia', link: 'https://distrokid.com/hyperfollow/nano01/ema-da-bahia' },
+  { name: 'Neblina na Pista', link: 'https://distrokid.com/hyperfollow/nano01/neblina-na-pista' },
+  { name: 'Upgrade', link: 'https://distrokid.com/hyperfollow/nano01/upgrade' },
+  { name: 'Glow Up', link: 'https://distrokid.com/hyperfollow/nano01/glow-up' },
+  { name: 'Saldo Negativo', link: 'https://distrokid.com/hyperfollow/nano01/saldo-negativo' },
+  { name: 'Onde o Fole Mora', link: 'https://distrokid.com/hyperfollow/nano01/onde-o-fole-mora' },
+  { name: 'Ritmo da Roça', link: 'https://distrokid.com/hyperfollow/nano01/ritmo-da-roa' },
+  { name: 'São João', link: 'https://distrokid.com/hyperfollow/nano01/sao-joo' },
+  { name: 'O GMBI Pegou a Ema do Bahia', link: 'https://distrokid.com/hyperfollow/nano01/o-gmbi-pegou-a-ema-do-bahia' },
+  { name: 'O Luxo da Rua', link: 'https://distrokid.com/hyperfollow/nano01/o-luxo-da-rua' },
+  { name: 'Fora do Jogo', link: 'https://distrokid.com/hyperfollow/nano01/fora-do-jogo' },
+  { name: 'Vitrine de Vidro', link: 'https://distrokid.com/hyperfollow/nano01/vitrine-de-vidro' },
+  { name: 'Máquina Absoluta', link: 'https://distrokid.com/hyperfollow/nano01/maquina-absoluta' },
+  { name: 'Chamego do Peão', link: 'https://distrokid.com/hyperfollow/nano01/chamego-do-peo' },
+  { name: 'Código Provado', link: 'https://distrokid.com/hyperfollow/nano01/cdigo-provado' },
+  { name: 'The Useless One', link: 'https://distrokid.com/hyperfollow/nano01/the-useless-one' },
+  { name: 'O Inútil', link: 'https://distrokid.com/hyperfollow/nano01/o-intil' },
+  { name: 'The Radio and the Hoe', link: 'https://distrokid.com/hyperfollow/nano01/the-radio-and-the-hoe' },
+  { name: 'O Rádio e a Enxada', link: 'https://distrokid.com/hyperfollow/nano01/o-rdio-a-enxada' },
+  { name: 'Stellar Sovereignty', link: 'https://distrokid.com/hyperfollow/nano01/stellar-sovereignty' },
+  { name: 'Soberania Estelar', link: 'https://distrokid.com/hyperfollow/nano01/soberania-estelar' },
+  { name: 'Oxigênio', link: 'https://distrokid.com/hyperfollow/nano01/oxignio' },
+  { name: 'Oxygen', link: 'https://distrokid.com/hyperfollow/nano01/oxygen' },
+  { name: 'The Vision Is Clear', link: 'https://distrokid.com/hyperfollow/nano01/the-vision-is-clear' },
+  { name: 'Nano01', link: 'https://distrokid.com/hyperfollow/nano01/nano01' }
 ];
 
 function escapeHtml(text) {
@@ -449,7 +520,7 @@ function previewCreationCard() {
   const titleEl = document.getElementById('card-song-title');
 
   const name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "Nano01";
-  const song = songSelect ? songSelect.value : "Chora no 22 bebê";
+  const song = songSelect ? songSelect.value : "Spend The Dollars";
 
   if(tagEl) tagEl.innerText = '@' + name;
   if(titleEl) titleEl.innerText = song;
@@ -461,7 +532,7 @@ function generateAILegeneration() {
   const nameInput = document.getElementById('creator-name');
   const songSelect = document.getElementById('creator-song');
   const author = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "Nano01";
-  const song = songSelect ? songSelect.value : "Chora no 22 bebê";
+  const song = songSelect ? songSelect.value : "Spend The Dollars";
   
   const foundSong = officialCatalog.find(s => s.name === song);
   const songLink = foundSong ? foundSong.link : 'https://distrokid.com/hyperfollow/nano01';
@@ -485,7 +556,7 @@ function generateAILegeneration() {
 
 function shareToSocial(platform) {
   const songSelect = document.getElementById('creator-song');
-  const song = songSelect ? songSelect.value : "Chora no 22 bebê";
+  const song = songSelect ? songSelect.value : "Spend The Dollars";
   const foundSong = officialCatalog.find(s => s.name === song);
   const songLink = foundSong ? foundSong.link : 'https://distrokid.com/hyperfollow/nano01';
   const captionBox = document.getElementById('ai-caption-box');
@@ -569,7 +640,7 @@ async function publishToCommunity() {
   const nameInput = document.getElementById('creator-name');
   const songSelect = document.getElementById('creator-song');
   const author = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "Nano01";
-  const songName = songSelect ? songSelect.value : "Chora no 22 bebê";
+  const songName = songSelect ? songSelect.value : "Spend The Dollars";
 
   try {
     const { error } = await supabaseClient
